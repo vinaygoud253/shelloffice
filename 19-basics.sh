@@ -1,8 +1,12 @@
-number1=$1
-number2=$2
-echo "The first number is: $number1"
-echo "The second number is: $number2"
-echo "The sum of the two numbers is: $((number1 + number2))"
-echo "The difference of the two numbers is: $((number1 - number2))"
-echo "The product of the two numbers is: $((number1 * number2))"
-echo "The quotient of the two numbers is: $((number1 / number2))"
+#!/bin/bash
+echo "Please enter your name:"
+read Username
+echo "Please enter the password:"
+read -s Password
+echo "Hello, $Username! Welcome to the script."
+echo "Your password is securely stored."
+if [ "$1" == "admin" ]; then
+    echo "You have admin privileges and your password is $Password."
+else
+    echo "You are a regular user."
+fi
